@@ -1,0 +1,14 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# OS junk files
+.DS_Store
+Thumbs.db
+Desktop.ini
